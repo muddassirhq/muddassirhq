@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Ahmed Syed · MuddassirHQ: fractional forward deployed engineer" width="100%">
+  <img src="./banner.png" alt="Ahmed Syed · MuddassirHQ: fractional forward deployed engineer" width="100%">
 </p>
 
 <p align="center">
