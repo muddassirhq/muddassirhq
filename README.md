@@ -27,7 +27,7 @@
 | 📝 | **Proposal generator** | Configurable proposals and statements of work with phases, pricing and timelines | Rules-based configuration, document generation |
 | 🚚 | **Lorry receipt generator** | Consignment notes and lorry receipts for transport businesses | Single-file HTML app, print-ready layouts |
 | 📊 | **Excel add-ins** | Add-ins that take repetitive spreadsheet work off finance teams | Excel add-ins, VBA |
-| ⚙️ | **Office automation** | Monthly invoicing, PowerPoint/PDF conversion, approval flows | Power Automate, Make, PowerShell COM, Zoho Mail |
+| ⚙️ | **Office automation** | Monthly invoicing, spreadsheet workflows, PowerPoint/PDF conversion, approval flows | Google Apps Script, Google Sheets, Power Automate, Zapier, Make, PowerShell COM, Zoho Mail |
 
 ### Content, links & the in-app browser problem
 | | Product | What it does | Building blocks |
@@ -42,7 +42,7 @@
 |---|---|---|---|
 | 🍎 | [**Apple Notes for Blogger**](https://github.com/muddassirhq/apple-notes-blogger-theme) | Three panes, dark mode, gallery view, iPhone-style mobile layout | Blogger XML templating, CSS, vanilla JS |
 | 🌱 | [**Sliding Garden**](https://github.com/muddassirhq/sliding-garden-blogger-theme) | Digital garden for Blogger: sliding panes, wiki links, backlinks, garden map | Blogger templating, link graphs, Python build tooling |
-| 🧩 | **Design systems** | Reusable UI systems for my products and client sites | Design tokens, component libraries, Tailwind CSS |
+| 🧩 | **Junction design system** | The design system behind a university community platform's apps, now reused across my products and client sites | Design tokens, component libraries, Tailwind CSS |
 | 🗒️ | **Ather Tab & Ather Notepad** · Ather Sultana | Local-first note-taking Chrome extensions, published by Ather Sultana | Chrome Extensions (Manifest V3), storage and sync, Markdown |
 | 📓 | **OneNotebook** *(personal, in progress)* | A synced, local-first notebook that works across devices | Firebase, PWA, offline-first |
 | 🧰 | **Browser utilities** | Passport photo sheets, image compressor, circular profile pictures, audio remixer | Canvas, Web Audio, single-file apps |
@@ -65,7 +65,12 @@
   <img src="https://img.shields.io/badge/Outlook_%26_Excel_add--ins-107C41?style=flat-square" alt="Office add-ins">
   <img src="https://img.shields.io/badge/VBA-4B4B4B?style=flat-square" alt="VBA">
   <br>
+  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square" alt="Google Apps Script">
+  <img src="https://img.shields.io/badge/Google_Sheets_%26_Workspace_automation-34A853?style=flat-square" alt="Google Workspace automation">
+  <img src="https://img.shields.io/badge/Zapier-FF4F00?style=flat-square" alt="Zapier">
+  <br>
   <img src="https://img.shields.io/badge/Zoho_One_Admin-E42527?style=flat-square" alt="Zoho One">
+  <img src="https://img.shields.io/badge/Zoho_Books-E42527?style=flat-square" alt="Zoho Books">
   <img src="https://img.shields.io/badge/Tally-1F4E9C?style=flat-square" alt="Tally">
   <img src="https://img.shields.io/badge/Playwright_RPA-2EAD33?style=flat-square" alt="Playwright">
   <img src="https://img.shields.io/badge/Make-6D00CC?style=flat-square" alt="Make">
